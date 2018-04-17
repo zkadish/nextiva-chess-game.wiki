@@ -2,5 +2,8 @@
 
 ###  Short notes:
 For **ChessboardComponent.js** player1 always mean white side'.
-Action **makeMove** receive new move state send to store without any verification.
+
+Action **makeMove(**_FEN string_**)** receive new move state send to store without any verification.
+
+_FEN string_ - short notice about current position of all figures on board, player's turn, etc.
 
